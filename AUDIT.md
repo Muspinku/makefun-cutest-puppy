@@ -72,8 +72,8 @@ ditemukan & diperbaiki sampai tuntas:
 - README jelas + `entry.png` (sample output, byte-identik dengan hasil
   program) + STRATEGY.md tersimpan di repo.
 - Repo: https://github.com/Muspinku/makefun-cutest-puppy
-  commit <SHA AKAN DIISI SETELAH PUSH>, remote HEAD == local HEAD
-  (terverifikasi via `git ls-remote`).
+  commit 37b883ec04b0aabcf2568b0aa6d890d8720ab5f2 (master),
+  remote HEAD == local HEAD (terverifikasi via `git ls-remote`).
 - TIDAK SUBMIT. Submit masih TERBLOKIR flag sistem CLI make.fun —
   entri ini BUILD-READY, gabung antrean ditahan. Tidak ada perintah
   submit yang dijalankan; tidak ada baris curl|tar yang dijalankan.
